@@ -1,0 +1,46 @@
+# Datasets & large binary checkpoints
+data/
+*.pt
+*.pth
+*.tar.gz
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# LaTeX build artifacts
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex*
+report/*.toc
+report/*.xdv
+
+# Course-internal docs, papers, drafts & legacy scratch files (not for public code repo)
+参考文献/
+PRE/
+性能估算/
+experiments/
+notebooks/
+*.docx
+*.pptx
+20篇小组论文方向分析.md
+第12篇论文介绍_LoRA后门攻击_CBA.md
+课程设计实施计划.md
+实验时间与云端成本估算.md
+新技术安全小组作业要求.md
+
+# Keep personal thesis/report (contains real name & student ID) local
+report/
+
+# Keep summary tables & figures in public repo; ignore bulky per-run raw logs/checkpoints
+results/smoke/
+results/_diag*/
+results/mnist/
+results/cifar10/

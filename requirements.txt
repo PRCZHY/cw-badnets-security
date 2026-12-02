@@ -1,0 +1,6 @@
+# Verified environment (Python 3.11.2, Windows, CUDA 13.0, NVIDIA GeForce RTX 5060)
+# Install PyTorch matching your local CUDA version from https://pytorch.org/get-started/locally/
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+matplotlib>=3.8.0
